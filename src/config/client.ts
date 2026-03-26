@@ -79,13 +79,12 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Sarah Houghton", rating: 5, text: "Wonderfully quick and easy booking system and good communication. Kyle worked hard and did a great job tidying up our garden in readiness for winter. Will definitely be booking again and recommending to family and friends. Thank you! ", date: "4 months ago" },
-    { name: "Arjun Jassal", rating: 5, text: "New Very professional and good prices. Easy to book and was a hassle free experience. 10/10 would recommend ", date: "2 weeks ago" },
-    { name: "Vijay Chouhan", rating: 5, text: "Kyle was excellent in our garden. He did a fantastic job with the hedge, and the lawn and general tidy-up making everything look so much better. I'd definitely recommend him. ", date: "7 months ago" },
-    { name: "Nicola Ready", rating: 5, text: "Really pleased with the quality of Kyle’s work. Great communication, great price - informative and helpful advice given for after care. Have rebooked for future work and am already recommending him to others! ", date: "7 months ago" },
-    { name: "Jeannette Davies", rating: 5, text: "Very satisfied with Kyle’s work. Will continue with this service. Will also recommend him to friends and family. ", date: "3 years ago" },
-    { name: "Danielle Balana", rating: 5, text: "Kyle did a fantastic job for the 2 jobs we booked him in for. Grass was cut nicely and overgrown bushes trimmed down. Thank you Kyle! ", date: "6 months ago" },
-    { name: "A D", rating: 5, text: "Fast and prompt service, great work. Will use again 100%. Great rates, not a rip off like other companies. ", date: "5 months ago" },
+    { name: "Louie Aloys", rating: 5, text: "Great service, good job", date: "a week ago", badge: "Local Guide" },
+    { name: "Arjun Jassal", rating: 5, text: "Very professional and good prices. Easy to book and was a hassle free experience. 10/10 would recommend", date: "2 weeks ago" },
+    { name: "Khyati Babaria", rating: 5, text: "Very punctual and professional service. He cleaned my garden at very short notice, even in bad weather", date: "a month ago" },
+    { name: "Alan Streluk", rating: 5, text: "Kyle was both punctual and professional.  He made a great job of cutting my hedge as well as cleaning up and removing the cuttings. I can thoroughly recommend him and his services...", date: "a month ago", badge: "Local Guide" },
+    { name: "Vivienne", rating: 5, text: "Kyle has done a thorough job on my garden after it was neglected by my ex for over a year. He got it sale ready in less than a day. Thank you so much. Great communication and price!!!", date: "a month ago" },
+    { name: "Sarah Houghton", rating: 5, text: "Wonderfully quick and easy booking system and good communication. Kyle worked hard and did a great job tidying up our garden in readiness for winter. Will definitely be booking again and recommending to family and friends. Thank you!", date: "4 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
