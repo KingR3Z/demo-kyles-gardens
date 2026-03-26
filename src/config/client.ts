@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "7",
 
   // Services
   services: [
@@ -79,9 +79,13 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Sarah Houghton", rating: 5, text: "Wonderfully quick and easy booking system and good communication. Kyle worked hard and did a great job tidying up our garden in readiness for winter. Will definitely be booking again and recommending to family and friends. Thank you! ", date: "4 months ago" },
+    { name: "Arjun Jassal", rating: 5, text: "New Very professional and good prices. Easy to book and was a hassle free experience. 10/10 would recommend ", date: "2 weeks ago" },
+    { name: "Vijay Chouhan", rating: 5, text: "Kyle was excellent in our garden. He did a fantastic job with the hedge, and the lawn and general tidy-up making everything look so much better. I'd definitely recommend him. ", date: "7 months ago" },
+    { name: "Nicola Ready", rating: 5, text: "Really pleased with the quality of Kyle’s work. Great communication, great price - informative and helpful advice given for after care. Have rebooked for future work and am already recommending him to others! ", date: "7 months ago" },
+    { name: "Jeannette Davies", rating: 5, text: "Very satisfied with Kyle’s work. Will continue with this service. Will also recommend him to friends and family. ", date: "3 years ago" },
+    { name: "Danielle Balana", rating: 5, text: "Kyle did a fantastic job for the 2 jobs we booked him in for. Grass was cut nicely and overgrown bushes trimmed down. Thank you Kyle! ", date: "6 months ago" },
+    { name: "A D", rating: 5, text: "Fast and prompt service, great work. Will use again 100%. Great rates, not a rip off like other companies. ", date: "5 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
